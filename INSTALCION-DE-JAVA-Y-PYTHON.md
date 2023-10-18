@@ -1,6 +1,6 @@
 # Instalación de Java y PYTHON
-Intalación de lenguaje de Java
-Instalación de Java 
+## Intalación de lenguaje de Java
+### Instalación de Java 
 ![IMG-20231017-WA0130](https://github.com/tinobest1/Taller0001/assets/147663974/1902fc84-ab78-47d5-b19c-d7ef3d4298f5)
 -Descargar y abrir el instalador del programa 
 
@@ -10,7 +10,7 @@ Instalación de Java
 -Esperamos que acabe de instalar
 ![IMG-20231017-WA0139](https://github.com/tinobest1/Taller0001/assets/147663974/c5614020-3be8-47a6-995c-f5fb0495496b)
 -Cerramos el instalador al finalizar
-Instalación de NetBeans
+## Instalación de NetBeans
 ![IMG-20231017-WA0131](https://github.com/tinobest1/Taller0001/assets/147663974/28e38eda-1ae5-4387-84d6-5781f2a2295a)
 Accedemos a página de descarga
 ![IMG-20231017-WA0138](https://github.com/tinobest1/Taller0001/assets/147663974/f5ce41e7-2e09-469b-96b6-229af2a7f2a7)
@@ -27,8 +27,8 @@ Aceptamos términos de la licencia
 -Esperamos hasta que el proceso de instalación finalize
 ![IMG-20231017-WA0144](https://github.com/tinobest1/Taller0001/assets/147663974/bcfa64d3-5d22-4b9e-9519-5c46ac4a8333)
 -Una vez culminado el proceso de instalación, cerramos el instalador
-Instalación de lenguaje Python
-Instalación de Python
+## Instalación de lenguaje Python
+### Instalación de Python
 ![IMG-20231017-WA0156](https://github.com/tinobest1/Taller0001/assets/147663974/aaa16a28-a912-4844-b617-e3cee4653220)
 Accedemos a la página oficial de Python 
 ![IMG-20231017-WA0155](https://github.com/tinobest1/Taller0001/assets/147663974/79485571-653c-43e2-ba5c-6b0ba8cf9b9c)
@@ -41,7 +41,7 @@ Descargamos el instalador
 -Esperamos hasta que el proceso de instalación finalize
 ![IMG-20231017-WA0158](https://github.com/tinobest1/Taller0001/assets/147663974/ca5efc01-13f4-4980-9615-6e482be36bc7)
 -Cerramos el instalador
-Instalación de SublimeText
+## Instalación de SublimeText
 ![IMG-20231017-WA0159](https://github.com/tinobest1/Taller0001/assets/147663974/d52f5bf4-4978-430c-8f80-7cff92d4ee38)
 -Nos ubicamos a la página de SublimeText para descargar el instalador
 ![IMG-20231017-WA0164](https://github.com/tinobest1/Taller0001/assets/147663974/00eddb84-a2b0-494d-8631-b7acb1bd7875)
